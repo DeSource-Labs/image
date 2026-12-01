@@ -42,14 +42,14 @@
     "clean": "rimraf dist test-results coverage .angular demo/dist",
     "clean:modules": "rimraf node_modules",
     "build": "pnpm clean && pnpm build:internal",
-    "build:internal": "ng-packagr -p ng-package.json && node ../../scripts/prepare-angular-package.mts",
+    "build:internal": "ng-packagr -p ng-package.json",
     "dev": "ng serve demo --port 5174",
     "build:demo": "ng build demo",
     "typecheck": "ngc -p tsconfig.lib.json --noEmit && ngc -p tsconfig.spec.json --noEmit && ngc -p demo/tsconfig.app.json --noEmit",
     "test:unit": "vitest run --config vitest.config.ts",
     "test:unit:coverage": "vitest run --config vitest.config.ts --coverage.enabled --coverage.provider=v8 --coverage.reporter=lcov --coverage.reportsDirectory=coverage",
     "test:e2e": "playwright test --config playwright.config.ts",
-    "publish:check": "publint dist && attw --pack dist --ignore-rules=cjs-resolves-to-esm"
+    "publish:check": "node ../../scripts/check-package.mts --ignore-rules=cjs-resolves-to-esm"
   },
   "dependencies": {
     "@desource/image": "workspace:*",

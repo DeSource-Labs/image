@@ -92,7 +92,7 @@
     "test:unit": "vitest run",
     "test:unit:coverage": "vitest run --coverage.enabled --coverage.provider=v8 --coverage.reporter=lcov --coverage.reportsDirectory=coverage",
     "test:e2e": "playwright test --config playwright.config.ts",
-    "publish:check": "publint && attw --pack . --ignore-rules=cjs-resolves-to-esm"
+    "publish:check": "node ../../scripts/check-package.mts --ignore-rules=cjs-resolves-to-esm"
   },
   "dependencies": {
     "@desource/image": "workspace:*"
