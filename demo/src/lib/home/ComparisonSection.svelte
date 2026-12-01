@@ -67,9 +67,9 @@
           </tr>
           <tr>
             <th><a href="https://unpic.pics/">Unpic</a></th>
-            <td data-label="Best fit"
-              >Cross-framework responsive images already hosted on recognizable CDN or CMS URLs</td
-            >
+            <td data-label="Best fit">
+              Cross-framework responsive images already hosted on recognizable CDN or CMS URLs
+            </td>
             <td data-label="Provider choice">
               Detects the provider from each source URL; local or unknown sources need a fallback
             </td>

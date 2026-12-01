@@ -41,7 +41,8 @@
               <a
                 href={resolve('/providers/[provider]', { provider: provider.slug })}
                 aria-current={provider.id === data.provider.id ? 'page' : undefined}
-                >{provider.name}
+              >
+                {provider.name}
               </a>
             </li>
           {/each}

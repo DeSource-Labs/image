@@ -92,7 +92,7 @@
     "test:unit": "vitest run",
     "test:unit:coverage": "vitest run --coverage.enabled --coverage.provider=v8 --coverage.reporter=lcov --coverage.reportsDirectory=coverage",
     "test:e2e": "playwright test --config playwright.config.ts",
-    "publish:check": "publint && attw --pack . --ignore-rules=cjs-resolves-to-esm"
+    "publish:check": "node ../../scripts/check-package.mts --ignore-rules=cjs-resolves-to-esm"
   },
   "dependencies": {
     "@desource/image": "workspace:*"
@@ -111,9 +111,9 @@
     }
   },
   "devDependencies": {
-    "@sveltejs/package": "^3.0.2",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "svelte": "^5.57.3",
+    "@sveltejs/package": "^3.0.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "svelte": "^5.59.2",
     "svelte-check": "^4.7.8"
   }
 }

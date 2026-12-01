@@ -138,8 +138,10 @@
           aria-controls="framework-code-panel"
           tabindex={framework === name ? 0 : -1}
           onclick={() => (framework = name)}
-          onkeydown={handleTabKeydown}>{frameworkLabel(name)}</button
+          onkeydown={handleTabKeydown}
         >
+          {frameworkLabel(name)}
+        </button>
       {/each}
     </div>
     <div
@@ -172,8 +174,10 @@
               type="button"
               class:active={framework === name}
               aria-pressed={framework === name}
-              onclick={() => (framework = name)}>{frameworkLabel(name)}</button
+              onclick={() => (framework = name)}
             >
+              {frameworkLabel(name)}
+            </button>
           {/each}
         </div>
         <select class="package-manager-switch" aria-label="Package manager" bind:value={packageManager}>

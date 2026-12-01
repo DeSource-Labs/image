@@ -63,6 +63,8 @@ pnpm test:e2e
 pnpm validate:packages
 ```
 
+Package checks run `pnpm pack` from each workspace package and validate the resulting tarball with strict publint and Are the Types Wrong?. This checks the published file layout and lets pnpm resolve workspace dependencies, including Angular's `dist` package. Temporary tarballs are removed after validation.
+
 Add focused tests for behavior changes. Shared API behavior should use the contracts in `common/test`; framework-specific rendering and lifecycle behavior should remain in the owning package. Avoid tests that merely repeat TypeScript or implementation details.
 
 For provider changes, compare against the pinned Nuxt Image package and add URL-generation cases covering provider options and non-default modifiers.
