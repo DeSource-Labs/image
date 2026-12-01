@@ -1,5 +1,24 @@
 # @desource/image-react
 
+## 0.6.1
+
+### Patch Changes
+
+- Core | Angular | React | Svelte Upgrades:
+  - Improved package validation and publishing:
+    - Validated tarballs produced by `pnpm pack` with strict publint checks and Are the Types Wrong?.
+    - Used pnpm to resolve workspace dependencies and package Angular's `dist` output, removing the custom Angular manifest rewrite step.
+  - Updated development, build, and release dependencies:
+    - Updated Angular tooling to 22.3.0 and Analog integrations to 3.0.0.
+    - Updated Svelte to 5.59.2 and supporting packaging and Vite tooling.
+    - Updated Vite to 8.4.0 and Vitest with V8 coverage to 5.1.2.
+    - Updated Changesets CLI to 3.1.0 and its GitHub changelog package to 2.0.0.
+    - Updated linting, formatting, type definitions, and supporting development tools.
+    - Upgraded pnpm to 12.25.1.
+
+- Updated dependencies []:
+  - @desource/image@0.6.1
+
 ## 0.6.0
 
 ### Minor Changes
