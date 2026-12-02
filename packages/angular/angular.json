@@ -6,6 +6,22 @@
     "analytics": false
   },
   "projects": {
+    "image": {
+      "projectType": "library",
+      "root": "",
+      "sourceRoot": "",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:library",
+          "options": {
+            "tsConfig": "tsconfig.lib.json",
+            "outputPath": "dist",
+            "assets": ["CHANGELOG.md"],
+            "allowedNonPeerDependencies": ["@desource/image", "tslib"]
+          }
+        }
+      }
+    },
     "demo": {
       "projectType": "application",
       "root": "demo",
