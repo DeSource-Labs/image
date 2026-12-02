@@ -1,16 +1,17 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "rootDir": "src",
+    "rootDir": ".",
     "outDir": "dist",
     "tsBuildInfoFile": "dist/.tsbuildinfo",
     "declaration": true,
+    "declarationMap": false,
     "inlineSources": true
   },
   "angularCompilerOptions": {
     "compilationMode": "partial",
     "strictTemplates": true
   },
-  "include": ["src/**/*.ts"],
+  "include": ["src/**/*.ts", "server/src/**/*.ts"],
   "exclude": ["dist"]
 }

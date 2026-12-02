@@ -26,6 +26,10 @@
   "homepage": "https://github.com/DeSource-Labs/image#readme",
   "bugs": "https://github.com/DeSource-Labs/image/issues",
   "type": "module",
+  "exports": {
+    ".": "./src/public-api.ts",
+    "./server": "./server/src/public-api.ts"
+  },
   "sideEffects": false,
   "typesVersions": {
     "*": {
@@ -42,7 +46,7 @@
     "clean": "rimraf dist test-results coverage .angular demo/dist",
     "clean:modules": "rimraf node_modules",
     "build": "pnpm clean && pnpm build:internal",
-    "build:internal": "ng-packagr -p ng-package.json",
+    "build:internal": "ng build image",
     "dev": "ng serve demo --port 5174",
     "build:demo": "ng build demo",
     "typecheck": "ngc -p tsconfig.lib.json --noEmit && ngc -p tsconfig.spec.json --noEmit && ngc -p demo/tsconfig.app.json --noEmit",
@@ -74,7 +78,6 @@
     "@angular/compiler": "^22.3.0",
     "@angular/compiler-cli": "^22.3.0",
     "@angular/core": "^22.3.0",
-    "@angular/platform-browser": "^22.3.0",
-    "ng-packagr": "^22.3.0"
+    "@angular/platform-browser": "^22.3.0"
   }
 }
