@@ -2,13 +2,16 @@ packages:
   - 'packages/*'
   - 'demo'
 
+# Keep Angular's sass-embedded out of the demo's Vite resolution. Its compiler
+# stays open after svelte-check finishes, so the demo needs its own sass package.
+projectScopedOptionalPeers: true
+hoistPattern:
+  - '*'
+  - '!sass-embedded'
+
 overrides:
   # 1.2.5 is the last WASM runtime supporting this parser's exact emnapi alpha.6 pins.
   '@oxc-parser/binding-wasm32-wasi@0.158.0>@napi-rs/wasm-runtime': 1.2.5
-
-# Updates Yuku and fixes its codegen source-map API together.
-minimumReleaseAgeExclude:
-  - rolldown-plugin-dts@0.28.7
 
 allowBuilds:
   '@parcel/watcher': true
