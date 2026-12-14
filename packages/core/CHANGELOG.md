@@ -1,5 +1,31 @@
 # @desource/image
 
+## 0.6.2
+
+### Patch Changes
+
+- Core | Angular | React | Svelte Upgrades:
+  - Removed development dependencies and scripts from published package manifests through pnpm's `beforePacking` hook.
+  - Updated Vite to 8.4.2.
+  - Upgraded pnpm to 12.29.0.
+
+- Core Upgrades:
+  - Updated the runtime dependency `@noble/hashes` to 2.5.0.
+
+- Angular Upgrades:
+  - Migrated library packaging to `@angular/build:library`:
+    - Replaced `ng-packagr` with the Angular CLI's `ng build image` command.
+    - Defined the main and server entry points through package exports and consolidated their compilation settings.
+  - Updated Angular to 22.3.3 and Angular CLI and build tooling to 22.3.1.
+  - Updated Analog integrations to 3.1.0.
+
+- React Upgrades:
+  - Updated Next.js to 16.5.1.
+
+- Svelte Upgrades:
+  - Updated Svelte to 5.60.2.
+  - Updated `@sveltejs/vite-plugin-svelte` to 7.3.3 and `svelte-check` to 4.8.0.
+
 ## 0.6.1
 
 ### Patch Changes
