@@ -185,6 +185,8 @@ settings:
 overrides:
   '@oxc-parser/binding-wasm32-wasi@0.158.0>@napi-rs/wasm-runtime': 1.2.5
 
+pnpmfileChecksum: sha256-JKs2sjSxT5J8H3FmNnWjoZLa8yxHxK/19mkUCFJrfbY=
+
 importers:
 
   .:
